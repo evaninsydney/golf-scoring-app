@@ -1,0 +1,2 @@
+1) Create login page, with username, password and remember me check box
+2) Pass login details to API, return with authentication and JWT
