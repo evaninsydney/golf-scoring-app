@@ -1,12 +1,23 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component, signal, inject } from '@angular/core';
+import { RouterOutlet, Router } from '@angular/router';
+import { SharedData } from './pages/shared/sharedData';
 
 @Component({
   selector: 'app-root',
   imports: [RouterOutlet],
   templateUrl: './app.html',
-  styleUrl: './app.scss'
+  styleUrl: './app.scss',
+  providers: [SharedData],
 })
 export class App {
-  protected readonly title = signal('golf-scoring-app');
+  siteTitle: string;
+
+  private sharedData = inject(SharedData);
+  private router = inject(Router);
+  protected readonly title = signal(this.sharedData.siteTitle);
+
+  constructor() {
+    this.siteTitle = this.title();
+    console.log('App component initialized with site title:', this.siteTitle);
+  }
 }

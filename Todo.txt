@@ -1,2 +1,10 @@
-1) Create login page, with username, password and remember me check box
+1) Create login page, with username, password and remember me check box - done
 2) Pass login details to API, return with authentication and JWT
+3) Admin, super user page
+4) Add routing to user management, course management, player dashboard
+5) Admin - user management page
+   View all users, all CRUD functions
+   View of golf courses, all CRUD functions
+   CRUD UserType table
+6) User / Player dashboard
+    enter score after a round

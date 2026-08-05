@@ -1,1 +1,60 @@
-<p>dashboard works!</p>
+<div class="dashboard">
+
+  <header class="dashboard-header">
+    <h1>{{ sharedData.dashboardTitle }}</h1>
+    <p>Welcome to the administration dashboard.</p>
+  </header>
+
+  <section class="dashboard-grid">
+
+    <button class="dashboard-card" routerLink="/course-management">
+      <span class="icon">⛳</span>
+      <h2>Create Golf Course</h2>
+      <p>Add a new golf course.</p>
+    </button>
+
+    <button class="dashboard-card">
+      <span class="icon">🏌️</span>
+      <h2>Edit Golf Course</h2>
+      <p>Update course information.</p>
+    </button>
+
+    <button class="dashboard-card" routerLink="/user-management">
+      <span class="icon">👤</span>
+      <h2>Add Player</h2>
+      <p>Create a new player.</p>
+    </button>
+
+    <button class="dashboard-card">
+      <span class="icon">✏️</span>
+      <h2>Edit Player</h2>
+      <p>Modify player details.</p>
+    </button>
+
+    <button class="dashboard-card">
+      <span class="icon">🚫</span>
+      <h2>Disable Player</h2>
+      <p>Prevent a player from logging in.</p>
+    </button>
+
+    <button class="dashboard-card danger">
+      <span class="icon">🗑️</span>
+      <h2>Delete Player</h2>
+      <p>Permanently remove a player.</p>
+    </button>
+
+    <button class="dashboard-card">
+      <span class="icon">📊</span>
+      <h2>Reports</h2>
+      <p>View statistics and reports.</p>
+    </button>
+
+    <button class="dashboard-card logout">
+      <span class="icon">🚪</span>
+      <h2>Logout</h2>
+      <p>Sign out of the application.</p>
+    </button>
+
+  </section>
+
+</div>
