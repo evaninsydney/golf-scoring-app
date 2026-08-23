@@ -12,8 +12,10 @@ import { SharedData } from '../shared/sharedData';
 export class Dashboard {
 
 
-  constructor(public sharedData: SharedData) { }
-
-
+  constructor(public sharedData: SharedData) {
+    sharedData.isSuperAdmin = true;
+    sharedData.isAdmin = true;
+    sharedData.isPowerUser = true;
+  }
 
 }

@@ -12,7 +12,7 @@ import { SharedData } from './pages/shared/sharedData';
 export class App {
   siteTitle: string;
 
-  private sharedData = inject(SharedData);
+  public sharedData = inject(SharedData);
   private router = inject(Router);
   protected readonly title = signal(this.sharedData.siteTitle);
 

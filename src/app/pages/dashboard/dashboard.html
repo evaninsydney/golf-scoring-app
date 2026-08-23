@@ -7,46 +7,72 @@
 
   <section class="dashboard-grid">
 
-    <button class="dashboard-card" routerLink="/course-management">
+    <button class="dashboard-card" routerLink="/course-management/add">
       <span class="icon">⛳</span>
       <h2>Create Golf Course</h2>
       <p>Add a new golf course.</p>
     </button>
 
-    <button class="dashboard-card">
+    <button class="dashboard-card" routerLink="/course-management/edit">
       <span class="icon">🏌️</span>
       <h2>Edit Golf Course</h2>
       <p>Update course information.</p>
     </button>
 
-    <button class="dashboard-card" routerLink="/user-management">
+    <button class="dashboard-card" routerLink="/course-management/delete">
+      <span class="icon">🏌️</span>
+      <h2>Delete Golf Course</h2>
+      <p>Remove a golf course.</p>
+    </button>
+
+    <button class="dashboard-card" routerLink="/user-management/add">
       <span class="icon">👤</span>
       <h2>Add Player</h2>
       <p>Create a new player.</p>
     </button>
 
-    <button class="dashboard-card">
+    <button class="dashboard-card" routerLink="/user-management/edit">
       <span class="icon">✏️</span>
       <h2>Edit Player</h2>
       <p>Modify player details.</p>
     </button>
 
-    <button class="dashboard-card">
+    <button class="dashboard-card" routerLink="/user-management/disable">
       <span class="icon">🚫</span>
       <h2>Disable Player</h2>
       <p>Prevent a player from logging in.</p>
     </button>
 
-    <button class="dashboard-card danger">
+    <button class="dashboard-card" routerLink="/user-management/delete">
       <span class="icon">🗑️</span>
       <h2>Delete Player</h2>
       <p>Permanently remove a player.</p>
     </button>
 
-    <button class="dashboard-card">
+    <button class="dashboard-card" routerLink="/competition-dashboard">
+      <span class="icon">⛳</span>
+      <h2>Competition Dashboard</h2>
+      <p>Manage and view competitions.</p>
+    </button>
+
+@if (sharedData.isSuperAdmin)
+{
+    <button class="dashboard-card" routerLink="/reports">
       <span class="icon">📊</span>
       <h2>Reports</h2>
       <p>View statistics and reports.</p>
+    </button>
+
+    <button class="dashboard-card" routerLink="/user-management/user">
+      <span class="icon">📊</span>
+      <h2>User Management</h2>
+      <p>Manage user accounts.</p>
+    </button>
+
+    <button class="dashboard-card" routerLink="/user-management/role">
+      <span class="icon">📊</span>
+      <h2>Role Management</h2>
+      <p>Manage user roles and permissions.</p>
     </button>
 
     <button class="dashboard-card logout">
@@ -54,7 +80,7 @@
       <h2>Logout</h2>
       <p>Sign out of the application.</p>
     </button>
-
+  }
   </section>
 
 </div>
