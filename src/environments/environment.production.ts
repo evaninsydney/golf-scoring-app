@@ -3,6 +3,7 @@ export const environment = {
   imageUrlBase: 'assets/images/',
   loginAPI: 'http://localhost/login.API/api/Login',
   loginAPIUser: 'http://localhost/login.API/api/Login/LoginUser',
+  signUpAPIUser: 'https://localhost:7059/api/SignUp/signUpUser'
 };
 
 // production or distribution build

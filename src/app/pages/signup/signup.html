@@ -1,0 +1,49 @@
+<div class="signup-page">
+	<div class="signup-card">
+		<div class="logo">
+			<h1>The Golf Scoring System</h1>
+			<p>Create your account to get started</p>
+		</div>
+
+		<form [formGroup]="signupForm" (ngSubmit)="signup()">
+			<div class="form-group">
+				<label for="email">Email address</label>
+				<input id="email" name="email" type="email" placeholder="Enter your email address" autocomplete="email" formControlName="email">
+				@if (signupForm.controls.email.invalid && signupForm.controls.email.touched) {
+					<small>Please enter a valid email address.</small>
+				}
+			</div>
+
+			<div class="form-group">
+				<label for="username">Username</label>
+				<input id="username" name="username" type="text" placeholder="Choose a username" autocomplete="username" formControlName="username">
+				@if (signupForm.controls.username.invalid && signupForm.controls.username.touched) {
+					<small>Please enter a username.</small>
+				}
+			</div>
+
+			<div class="form-group">
+				<label for="password">Password</label>
+				<input id="password" name="password" type="password" placeholder="Create a password" autocomplete="new-password" formControlName="password">
+				@if (signupForm.controls.password.invalid && signupForm.controls.password.touched) {
+					<small>Please enter a password.</small>
+				}
+			</div>
+
+			<div class="form-group">
+				<label for="verify-password">Verify password</label>
+				<input id="verify-password" name="verifyPassword" type="password" placeholder="Re-enter your password" autocomplete="new-password" formControlName="verifyPassword">
+				@if (signupForm.controls.verifyPassword.invalid && signupForm.controls.verifyPassword.touched) {
+					<small>Please verify your password.</small>
+				}
+				@if (signupForm.hasError('passwordMismatch') && signupForm.controls.verifyPassword.touched) {
+					<small>Passwords must match.</small>
+				}
+			</div>
+
+			<button type="submit" class="signup-button">Create account</button>
+		</form>
+
+		<p class="login-prompt">Already have an account? <a href="/login">Log in</a>.</p>
+	</div>
+</div>

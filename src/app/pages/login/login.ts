@@ -52,7 +52,7 @@ export class Login {
     console.log(this.loginForm.value);
 
     const loginData = this.loginForm.getRawValue() as LoginDataInterface;
-
+    console.log("login data", loginData);
     // Call your authentication service here.
     this.dataService.LoginUser(loginData).subscribe(
       (response) => {

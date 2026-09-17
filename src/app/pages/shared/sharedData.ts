@@ -20,6 +20,12 @@ export interface LoginDataInterface {
   rememberMe: boolean;
 }
 
+export interface SignUpDataInterface {
+  username: string;
+  password: string;
+  emailAddress: string;
+}
+
 export interface LoginResponseInterface {
   loginSuccess: boolean;
   message: string;

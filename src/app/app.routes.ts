@@ -6,10 +6,12 @@ import { PlayerDashboard } from './pages/player-dashboard/player-dashboard';
 import { UserManagement } from './pages/user-management/user-management';
 import { ReportDashboard } from './pages/report-dashboard/report-dashboard';
 import { CompetitionDashboard } from './pages/competition-dashboard/competition-dashboard';
+import { Signup } from './pages/signup/signup';
 
 export const routes: Routes = [
   { path: '', redirectTo: '/login', pathMatch: 'full' },
   { path: 'login', component: Login },
+  { path: 'signup', component: Signup },
   { path: 'dashboard', component: Dashboard },
   { path: 'course-management/add', component: CourseManagement },
   { path: 'course-management/edit', component: CourseManagement },

@@ -1,8 +1,9 @@
 import { Component } from '@angular/core';
+import { NavigationComponent } from '../../components/navigation/navigation';
 
 @Component({
   selector: 'app-competition-dashboard',
-  imports: [],
+  imports: [NavigationComponent],
   templateUrl: './competition-dashboard.html',
   styleUrl: './competition-dashboard.scss',
 })

@@ -10,14 +10,14 @@ import { SharedData } from './pages/shared/sharedData';
   providers: [SharedData],
 })
 export class App {
-  siteTitle: string;
+  //siteTitle: string;
 
   public sharedData = inject(SharedData);
   private router = inject(Router);
-  protected readonly title = signal(this.sharedData.siteTitle);
+  //protected readonly title = signal(this.sharedData.siteTitle);
 
   constructor() {
-    this.siteTitle = this.title();
-    console.log('App component initialized with site title:', this.siteTitle);
+    //this.siteTitle = this.title();
+    //console.log('App component initialized with site title:', this.siteTitle);
   }
 }
